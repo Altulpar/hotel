@@ -12,7 +12,7 @@ export const metadata = { title: "Hizmetler", alternates: { canonical: "/hizmetl
 
 export default async function ServicesPage() {
   const records = await prisma.service.findMany({ where: { status: "PUBLISHED" }, orderBy: { sortOrder: "asc" } });
-  const isWifiService = (title: string) => /(ücretsiz\s*)?wi[ -]?fi/i.test(title);
+  const isWifiService = (title: string) => title.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/gi, "").toLowerCase().includes("wifi");
   const firstWifiIndex = records.findIndex((service) => isWifiService(service.title));
   const services = records.filter((service, index) => !isWifiService(service.title) || index === firstWifiIndex);
   return (
