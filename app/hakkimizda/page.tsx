@@ -15,14 +15,14 @@ export default async function AboutPage() {
       <PublicNav />
       <PageHero
         eyebrow="Hakkımızda"
-        title="Ada hayatının sakin ritmine uyumlanan otel."
+        title="Ada hayatının sakin ritmine uyumlanan tesis."
         description={hotel?.slogan || ""}
       />
       <main className="mx-auto grid max-w-7xl gap-10 px-4 py-16 md:grid-cols-[1fr_1fr] md:py-24">
         <div className="relative min-h-[420px] overflow-hidden rounded-lg">
           <Image
             src={hotel?.heroImageUrl || "https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=1800&q=80"}
-            alt={`${hotel?.hotelName || "Otel"} atmosferi`}
+            alt={`${hotel?.hotelName || "Tesis"} atmosferi`}
             fill
             className="object-cover"
           />

@@ -15,7 +15,7 @@ export default async function ServicesPage() {
   return (
     <>
       <PublicNav />
-      <PageHero eyebrow="Hizmetler" title="Konaklamayı rahatlatan olanaklar." description="Kahvaltıdan Wi-Fi erişimine, günlük kat hizmetinden çevre önerilerine kadar otel olanakları." />
+      <PageHero eyebrow="Hizmetler" title="Konaklamayı rahatlatan olanaklar." description="Kahvaltıdan Wi-Fi erişimine, günlük kat hizmetinden çevre önerilerine kadar tesis olanakları." />
       <main className="mx-auto grid max-w-7xl gap-5 px-4 py-16 sm:grid-cols-2 lg:grid-cols-3 md:py-24">
         {services.map((service) => {
           const Icon = icons[service.icon as keyof typeof icons] || Sparkles;

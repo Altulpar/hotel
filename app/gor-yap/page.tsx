@@ -17,7 +17,7 @@ export default async function NearbyPage() {
   return (
     <>
       <PublicNav />
-      <PageHero eyebrow="Gör & Yap" title="Otel çevresinde keşfedilecek yerler." description="Yakın rotalar, ada köyleri, sahil yürüyüşleri ve yerel deneyimler." />
+      <PageHero eyebrow="Gör & Yap" title="Tesis çevresinde keşfedilecek yerler." description="Yakın rotalar, ada köyleri, sahil yürüyüşleri ve yerel deneyimler." />
       <main className="mx-auto grid max-w-7xl gap-6 px-4 py-16 md:grid-cols-3 md:py-24">
         {places.map((place) => (
           <article key={place.id} className="overflow-hidden rounded-lg border border-coast-sage/20 bg-white">

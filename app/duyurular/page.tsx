@@ -18,7 +18,7 @@ export default async function AnnouncementsPage() {
   return (
     <>
       <PublicNav />
-      <PageHero eyebrow="Duyurular" title="Otel ve ada hayatından güncel notlar." description="Kahvaltı menüsü güncellemeleri, sezon bilgileri, yerel festival ve özel gün duyuruları." />
+      <PageHero eyebrow="Duyurular" title="Tesisimizden ve ada hayatından güncel notlar." description="Kahvaltı menüsü güncellemeleri, sezon bilgileri, yerel festival ve özel gün duyuruları." />
       <main className="mx-auto grid max-w-7xl gap-6 px-4 py-16 md:grid-cols-3 md:py-24">
         {announcements.map((item) => (
           <Link key={item.id} href={`/duyurular/${item.slug}`} className="overflow-hidden rounded-lg border border-coast-sage/20 bg-white transition hover:-translate-y-1 hover:shadow-soft">

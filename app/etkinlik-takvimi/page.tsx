@@ -24,7 +24,7 @@ export default async function CalendarPage() {
   return (
     <>
       <PublicNav />
-      <PageHero eyebrow="Takvim" title="Kahvaltı, etkinlik ve ada notları." description="Özel kahvaltı menüleri, otel etkinlikleri, yerel aktiviteler ve sezon duyuruları." />
+      <PageHero eyebrow="Takvim" title="Kahvaltı, etkinlik ve ada notları." description="Özel kahvaltı menüleri, tesis etkinlikleri, yerel aktiviteler ve sezon duyuruları." />
       <main className="mx-auto max-w-5xl px-4 py-16 md:py-24">
         <div className="grid gap-5">
           {items.map((item) => (
