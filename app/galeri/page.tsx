@@ -23,7 +23,7 @@ export default async function GalleryPage() {
   return (
     <>
       <PublicNav />
-      <PageHero eyebrow="Galeri" title="Otelin atmosferinden kareler." description="Odalar, manzara, kahvaltı, etkinlikler ve çevredeki keşif noktaları." />
+      <PageHero eyebrow="Galeri" title="Tesisimizin atmosferinden kareler." description="Odalar, manzara, kahvaltı, etkinlikler ve çevredeki keşif noktaları." />
       <main className="mx-auto max-w-7xl px-4 py-16 md:py-24">
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {images.map((image) => (

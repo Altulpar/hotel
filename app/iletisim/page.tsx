@@ -13,7 +13,7 @@ export default async function ContactPage() {
   return (
     <>
       <PublicNav />
-      <PageHero eyebrow="İletişim" title="Bize ulaşın, otel hakkında bilgi alın." description="Telefon ve e-posta ile bize ulaşabilirsiniz." />
+      <PageHero eyebrow="İletişim" title="Bize ulaşın, tesisimiz hakkında bilgi alın." description="Telefon ve e-posta ile bize ulaşabilirsiniz." />
       <main className="mx-auto max-w-3xl px-4 py-16 md:py-24">
         <section>
           <div className="grid gap-4">

@@ -168,7 +168,7 @@ export default async function HomePage() {
             <div className="rounded-lg bg-coast-deep p-8 text-white">
               <h2 className="font-serif text-4xl font-semibold">Bilgi almak ister misiniz?</h2>
               <p className="mt-4 leading-7 text-white/75">
-                Oda özellikleri, ulaşım ve otel olanakları hakkında bize telefon veya e-posta ile ulaşabilirsiniz.
+                Oda özellikleri, ulaşım ve tesisimizin olanakları hakkında bize telefon veya e-posta ile ulaşabilirsiniz.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 {hotel?.phone && <Button href={`tel:${hotel.phone}`} variant="secondary"><Phone size={18} /> Hemen Ara</Button>}
