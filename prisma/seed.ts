@@ -71,7 +71,7 @@ async function main() {
         title: "Ücretsiz Wi-Fi",
         slug: "ucretsiz-wifi",
         icon: "Wifi",
-        description: "Otel genelinde hızlı ve ücretsiz internet erişimi.",
+        description: "Tesis genelinde hızlı ve ücretsiz internet erişimi.",
         sortOrder: 2
       },
       {

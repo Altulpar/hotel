@@ -11,7 +11,10 @@ const icons = { Coffee, Sparkles, Wifi, Car, Utensils, Trees, Wind, Map };
 export const metadata = { title: "Hizmetler", alternates: { canonical: "/hizmetler" } };
 
 export default async function ServicesPage() {
-  const services = await prisma.service.findMany({ where: { status: "PUBLISHED" }, orderBy: { sortOrder: "asc" } });
+  const records = await prisma.service.findMany({ where: { status: "PUBLISHED" }, orderBy: { sortOrder: "asc" } });
+  const isWifiService = (title: string) => /(ücretsiz\s*)?wi[ -]?fi/i.test(title);
+  const firstWifiIndex = records.findIndex((service) => isWifiService(service.title));
+  const services = records.filter((service, index) => !isWifiService(service.title) || index === firstWifiIndex);
   return (
     <>
       <PublicNav />
@@ -25,7 +28,9 @@ export default async function ServicesPage() {
                 <Icon size={22} />
               </div>
               <h2 className="mt-5 font-serif text-2xl font-semibold">{service.title}</h2>
-              <p className="mt-3 leading-7 text-coast-ink/65">{service.description}</p>
+              <p className="mt-3 leading-7 text-coast-ink/65">
+                {isWifiService(service.title) ? "Tesis genelinde hızlı ve ücretsiz internet erişimi." : service.description}
+              </p>
             </article>
           );
         })}
